@@ -152,7 +152,7 @@ the complete bundled RQ1 commit list.
 | `postprocess/` | Source/sink and cross-rule report deduplication. |
 | `artifact` | Wrapper that sets the Python path and locates the bundled analyzer. |
 
-## CVEs Identified by TyPatch (23)
+## CVEs Identified by TyPatch
 
 - [CVE-2026-68310](https://nvd.nist.gov/vuln/detail/CVE-2026-68310)
 - [CVE-2026-68327](https://nvd.nist.gov/vuln/detail/CVE-2026-68327)
