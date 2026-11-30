@@ -152,6 +152,32 @@ the complete bundled RQ1 commit list.
 | `postprocess/` | Source/sink and cross-rule report deduplication. |
 | `artifact` | Wrapper that sets the Python path and locates the bundled analyzer. |
 
+## CVEs Identified by TyPatch (23)
+
+- [CVE-2026-68310](https://nvd.nist.gov/vuln/detail/CVE-2026-68310)
+- [CVE-2026-68327](https://nvd.nist.gov/vuln/detail/CVE-2026-68327)
+- [CVE-2026-68328](https://nvd.nist.gov/vuln/detail/CVE-2026-68328)
+- [CVE-2026-68354](https://nvd.nist.gov/vuln/detail/CVE-2026-68354)
+- [CVE-2026-68375](https://nvd.nist.gov/vuln/detail/CVE-2026-68375)
+- [CVE-2026-68389](https://nvd.nist.gov/vuln/detail/CVE-2026-68389)
+- [CVE-2026-68417](https://nvd.nist.gov/vuln/detail/CVE-2026-68417)
+- [CVE-2026-72171](https://nvd.nist.gov/vuln/detail/CVE-2026-72171)
+- [CVE-2026-72406](https://nvd.nist.gov/vuln/detail/CVE-2026-72406)
+- [CVE-2026-72460](https://nvd.nist.gov/vuln/detail/CVE-2026-72460)
+- [CVE-2026-74263](https://nvd.nist.gov/vuln/detail/CVE-2026-74263)
+- [CVE-2026-89870](https://nvd.nist.gov/vuln/detail/CVE-2026-89870)
+- [CVE-2026-89895](https://nvd.nist.gov/vuln/detail/CVE-2026-89895)
+- [CVE-2026-89897](https://nvd.nist.gov/vuln/detail/CVE-2026-89897)
+- [CVE-2026-90070](https://nvd.nist.gov/vuln/detail/CVE-2026-90070)
+- [CVE-2026-90114](https://nvd.nist.gov/vuln/detail/CVE-2026-90114)
+- [CVE-2026-90151](https://nvd.nist.gov/vuln/detail/CVE-2026-90151)
+- [CVE-2026-93049](https://nvd.nist.gov/vuln/detail/CVE-2026-93049)
+- [CVE-2026-93058](https://nvd.nist.gov/vuln/detail/CVE-2026-93058)
+- [CVE-2026-93070](https://nvd.nist.gov/vuln/detail/CVE-2026-93070)
+- [CVE-2026-93118](https://nvd.nist.gov/vuln/detail/CVE-2026-93118)
+- [CVE-2026-97418](https://nvd.nist.gov/vuln/detail/CVE-2026-97418)
+- [CVE-2026-97506](https://nvd.nist.gov/vuln/detail/CVE-2026-97506)
+
 ## Paper
 
 [arXiv abstract](https://arxiv.org/abs/2609.13728) ·
